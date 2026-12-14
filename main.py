@@ -9,6 +9,8 @@ LINE = (
 def main():
     if not 1 <= len(LINE) <= 140:
         raise ValueError("line must be 1-140 characters")
+    if any(ord(ch) < 32 or ord(ch) == 127 for ch in LINE):
+        raise ValueError("line must be a single line without control characters")
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as f:
