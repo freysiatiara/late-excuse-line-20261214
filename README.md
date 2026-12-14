@@ -1,4 +1,4 @@
-# Late Excuse Line
+# late-excuse-line-20261214
 
 Entry for [The Funniest One-Line Excuse for Being Late](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9) on make.fun.
 
